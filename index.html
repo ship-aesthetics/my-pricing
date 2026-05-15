@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Frontend development services. Honest pricing. No surprises.">
+<meta property="og:title" content="Work With Me — Pricing">
+<title>Work With Me — Pricing</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:      #f5f0e8;
+  --bg2:     #ede7d9;
+  --ink:     #111008;
+  --ink2:    #2a2518;
+  --muted:   #6a6050;
+  --dim:     #c8bfaa;
+  --rule:    #111008;
+  --red:     #c0392b;
+  --serif:   'Libre Baskerville', Georgia, serif;
+  --mono:    'IBM Plex Mono', monospace;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--mono);
+  background: var(--bg);
+  color: var(--ink);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── PAPER TEXTURE ── */
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+  mix-blend-mode: multiply;
+}
+
+/* ── MASTHEAD ── */
+.masthead {
+  position: relative;
+  z-index: 1;
+  border-bottom: 3px double var(--rule);
+  padding: 28px 48px 20px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: 16px;
+  animation: fade-in .6s ease both;
+}
+
+.name-block {}
+
+.name-eyebrow {
+  font-size: 9px;
+  letter-spacing: .4em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.name-title {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 6vw, 4.5rem);
+  font-weight: 700;
+  line-height: .95;
+  letter-spacing: -.02em;
+  color: var(--ink);
+}
+
+/* REPLACE THIS with your actual name */
+.name-title em {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.masthead-right {
+  text-align: right;
+  font-size: 10px;
+  letter-spacing: .1em;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.availability-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: #2d7a3a;
+  background: rgba(45,122,58,.08);
+  border: 1px solid rgba(45,122,58,.25);
+  padding: 4px 12px;
+  border-radius: 2px;
+  margin-bottom: 8px;
+}
+
+.av-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: #2d7a3a;
+  animation: av-pulse 2s ease-in-out infinite;
+}
+@keyframes av-pulse { 0%,100%{opacity:1} 50%{opacity:.3} }
+
+/* ── SUB ROW ── */
+.sub-row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 48px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 10px;
+  letter-spacing: .12em;
+  color: var(--muted);
+  flex-wrap: wrap;
+  gap: 6px;
+  animation: fade-in .6s .08s ease both;
+}
+
+/* ── MAIN ── */
+.main {
+  position: relative;
+  z-index: 1;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 48px 80px;
+}
+
+/* ── INTRO BLOCK ── */
+.intro {
+  border-bottom: 1px solid var(--dim);
+  padding: 40px 0 36px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 48px;
+  align-items: start;
+  animation: fade-in .6s .12s ease both;
+}
+
+@media (max-width: 700px) {
+  .intro { grid-template-columns: 1fr; }
+  .masthead { padding: 20px 24px 16px; }
+  .sub-row { padding: 8px 24px; }
+  .main { padding: 0 24px 60px; }
+}
+
+.intro-headline {
+  font-family: var(--serif);
+  font-size: clamp(1.4rem, 3.5vw, 2.2rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -.01em;
+}
+
+.intro-headline em {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.intro-right {}
+
+.intro-text {
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--muted);
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+
+.intro-note {
+  font-size: 11px;
+  color: var(--red);
+  letter-spacing: .06em;
+  line-height: 1.6;
+  padding: 10px 14px;
+  border-left: 2px solid var(--red);
+}
+
+/* ── SECTION LABEL ── */
+.section-label {
+  font-size: 9px;
+  letter-spacing: .4em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 32px 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.section-label::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--dim);
+}
+
+/* ── PRICING GRID ── */
+.pricing-wrap {
+  animation: fade-in .6s .2s ease both;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%,300px),1fr));
+  gap: 0;
+  border: 1px solid var(--rule);
+}
+
+.plan {
+  padding: 32px 28px;
+  border-right: 1px solid var(--rule);
+  position: relative;
+  transition: background .15s;
+}
+
+.plan:last-child { border-right: none; }
+.plan:hover { background: var(--bg2); }
+
+.plan.featured {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+
+.plan.featured:hover { background: var(--ink2); }
+
+.plan-tag {
+  font-size: 9px;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 20px;
+  display: block;
+}
+
+.plan.featured .plan-tag { color: rgba(245,240,232,.45); }
+
+.plan-name {
+  font-family: var(--serif);
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  margin-bottom: 4px;
+}
+
+.plan-price {
+  font-size: 2.8rem;
+  font-weight: 300;
+  line-height: 1;
+  margin-bottom: 4px;
+  letter-spacing: -.03em;
+}
+
+.plan-price sup {
+  font-size: 1.2rem;
+  vertical-align: top;
+  margin-top: 6px;
+  font-weight: 400;
+}
+
+.plan.featured .plan-price { color: var(--bg); }
+
+.plan-note {
+  font-size: 10px;
+  letter-spacing: .06em;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+.plan.featured .plan-note { color: rgba(245,240,232,.45); }
+
+.plan-rule { height: 1px; background: var(--dim); margin-bottom: 22px; }
+.plan.featured .plan-rule { background: rgba(245,240,232,.12); }
+
+.plan-includes {
+  font-size: 9px;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.plan.featured .plan-includes { color: rgba(245,240,232,.4); }
+
+.feat-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 28px;
+}
+
+.feat-list li {
+  font-size: 12.5px;
+  font-weight: 300;
+  color: var(--ink2);
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.5;
+}
+.plan.featured .feat-list li { color: var(--bg2); }
+
+.feat-list li::before {
+  content: '·';
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.1;
+  flex-shrink: 0;
+}
+.plan.featured .feat-list li::before { color: rgba(245,240,232,.4); }
+
+.not-included {
+  font-size: 11px;
+  font-weight: 300;
+  color: var(--dim);
+  line-height: 1.7;
+  padding-top: 12px;
+  border-top: 1px solid var(--dim);
+}
+.plan.featured .not-included { border-color: rgba(245,240,232,.1); color: rgba(245,240,232,.25); }
+
+.not-included strong {
+  display: block;
+  font-size: 9px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  color: var(--red);
+}
+.plan.featured .not-included strong { color: rgba(192,57,43,.7); }
+
+/* ── ADD-ONS ── */
+.addons-wrap {
+  animation: fade-in .6s .28s ease both;
+}
+
+.addons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px),1fr));
+  gap: 0;
+  border: 1px solid var(--dim);
+  border-top: none;
+}
+
+.addon {
+  padding: 20px 22px;
+  border-right: 1px solid var(--dim);
+  border-top: 1px solid var(--dim);
+  transition: background .15s;
+}
+.addon:last-child { border-right: none; }
+.addon:hover { background: var(--bg2); }
+
+.addon-name {
+  font-family: var(--serif);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.addon-price {
+  font-size: 1.1rem;
+  font-weight: 300;
+  letter-spacing: -.01em;
+  color: var(--ink2);
+  margin-bottom: 6px;
+}
+
+.addon-desc {
+  font-size: 11px;
+  font-weight: 300;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ── PROCESS ── */
+.process-wrap {
+  animation: fade-in .6s .34s ease both;
+}
+
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 0;
+  border: 1px solid var(--dim);
+}
+
+.step {
+  padding: 24px 22px;
+  border-right: 1px solid var(--dim);
+  position: relative;
+}
+.step:last-child { border-right: none; }
+
+.step-num {
+  font-size: 2rem;
+  font-weight: 300;
+  color: var(--dim);
+  line-height: 1;
+  margin-bottom: 10px;
+  letter-spacing: -.03em;
+}
+
+.step-name {
+  font-family: var(--serif);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.step-desc {
+  font-size: 11px;
+  font-weight: 300;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* ── FAQ ── */
+.faq-wrap {
+  animation: fade-in .6s .4s ease both;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border: 1px solid var(--dim);
+}
+
+@media (max-width: 640px) { .faq-grid { grid-template-columns: 1fr; } }
+
+.faq-item {
+  padding: 24px 24px;
+  border-bottom: 1px solid var(--dim);
+  border-right: 1px solid var(--dim);
+}
+
+.faq-item:nth-child(even) { border-right: none; }
+.faq-item:nth-last-child(-n+2) { border-bottom: none; }
+
+@media (max-width: 640px) {
+  .faq-item { border-right: none !important; }
+  .faq-item:last-child { border-bottom: none; }
+  .faq-item:nth-last-child(-n+2) { border-bottom: 1px solid var(--dim); }
+  .faq-item:last-child { border-bottom: none; }
+}
+
+.faq-q {
+  font-family: var(--serif);
+  font-size: .95rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.faq-a {
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* ── CTA ROW ── */
+.cta-row {
+  border: 1px solid var(--rule);
+  border-top: 3px double var(--rule);
+  padding: 36px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  animation: fade-in .6s .46s ease both;
+  margin-top: 0;
+}
+
+.cta-text {}
+
+.cta-headline {
+  font-family: var(--serif);
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  font-weight: 700;
+  margin-bottom: 4px;
+  letter-spacing: -.01em;
+}
+
+.cta-sub {
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--muted);
+  letter-spacing: .04em;
+}
+
+.cta-btns {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-ink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ink);
+  color: var(--bg);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background .15s;
+}
+.btn-ink:hover { background: var(--ink2); }
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  padding: 12px 24px;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all .15s;
+}
+.btn-outline:hover { background: var(--bg2); }
+
+/* ── FOOTER ── */
+footer {
+  position: relative;
+  z-index: 1;
+  border-top: 3px double var(--rule);
+  padding: 16px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--muted);
+  letter-spacing: .08em;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+@media (max-width: 700px) { footer { padding: 14px 24px; } }
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<header class="masthead">
+  <div class="name-block">
+    <div class="name-eyebrow">Frontend Developer · Bengaluru, India</div>
+    <!-- ↓ REPLACE WITH YOUR NAME ↓ -->
+    <h1 class="name-title">Your<em>Name</em><br>— Pricing.</h1>
+  </div>
+  <div class="masthead-right">
+    <div class="availability-badge">
+      <div class="av-dot"></div>
+      Available for projects
+    </div>
+    <div>Taking projects from June 2025</div>
+    <!-- ↑ UPDATE DATE ↑ -->
+    <div>Response within 24 hrs</div>
+    <div>India Standard Time (IST)</div>
+  </div>
+</header>
+
+<div class="sub-row">
+  <span>Honest rates. No hidden costs. No "it depends."</span>
+  <span>Updated: June 2025</span>
+  <!-- ↑ UPDATE DATE ↑ -->
+</div>
+
+<!-- MAIN -->
+<main class="main">
+
+  <!-- INTRO -->
+  <div class="intro">
+    <h2 class="intro-headline">You pay for the work.<br>Not the<em> meetings about the work.</em></h2>
+    <div class="intro-right">
+      <p class="intro-text">
+        I build fast, beautiful, frontend-only websites and web apps. I work with small businesses, founders, and creators who need a great digital presence without agency prices or freelancer uncertainty.
+      </p>
+      <p class="intro-text">
+        Every project starts with a clear scope. Pricing below is fixed — not "starting from." If your project needs something different, we'll figure it out before any money moves.
+      </p>
+      <div class="intro-note">
+        I don't do backend, databases, or ongoing maintenance by default. If you need those, I can recommend people.
+      </div>
+    </div>
+  </div>
+
+  <!-- PRICING -->
+  <div class="pricing-wrap">
+    <div class="section-label">Packages</div>
+    <div class="pricing-grid">
+
+      <div class="plan">
+        <span class="plan-tag">01 · Starter</span>
+        <div class="plan-name">Landing Page</div>
+        <div class="plan-price"><sup>₹</sup>8,000</div>
+        <div class="plan-note">Fixed price · 5–7 day turnaround</div>
+        <div class="plan-rule"></div>
+        <div class="plan-includes">Includes</div>
+        <ul class="feat-list">
+          <li>Single-page website</li>
+          <li>Hero, About, Services, Contact</li>
+          <li>Mobile responsive</li>
+          <li>WhatsApp / email CTA</li>
+          <li>Deployed to Vercel</li>
+          <li>2 revision rounds</li>
+        </ul>
+        <div class="not-included">
+          <strong>Not included</strong>
+          Domain purchase, content writing, logo design, backend forms.
+        </div>
+      </div>
+
+      <div class="plan featured">
+        <span class="plan-tag">02 · Most Popular</span>
+        <div class="plan-name">Full Site</div>
+        <div class="plan-price"><sup>₹</sup>18,000</div>
+        <div class="plan-note">Fixed price · 10–14 day turnaround</div>
+        <div class="plan-rule"></div>
+        <div class="plan-includes">Includes</div>
+        <ul class="feat-list">
+          <li>Up to 5 pages</li>
+          <li>Custom design — no templates</li>
+          <li>Animations & interactions</li>
+          <li>SEO meta tags, sitemap</li>
+          <li>Google Analytics setup</li>
+          <li>Mobile + tablet responsive</li>
+          <li>Deployed + custom domain setup</li>
+          <li>3 revision rounds</li>
+        </ul>
+        <div class="not-included">
+          <strong>Not included</strong>
+          Content writing, photography, domain cost, backend/CMS.
+        </div>
+      </div>
+
+      <div class="plan">
+        <span class="plan-tag">03 · Custom</span>
+        <div class="plan-name">Project</div>
+        <div class="plan-price">Let's talk</div>
+        <div class="plan-note">Custom scope · Timeline varies</div>
+        <div class="plan-rule"></div>
+        <div class="plan-includes">Good for</div>
+        <ul class="feat-list">
+          <li>Complex multi-page sites</li>
+          <li>Interactive tools & apps</li>
+          <li>Component libraries</li>
+          <li>Startup product pages</li>
+          <li>Ongoing retainer work</li>
+          <li>Figma-to-code builds</li>
+        </ul>
+        <div class="not-included">
+          <strong>Not included</strong>
+          Anything outside agreed scope. We document everything.
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ADD-ONS -->
+  <div class="addons-wrap">
+    <div class="section-label">Add-ons</div>
+    <div class="addons-grid">
+      <div class="addon">
+        <div class="addon-name">Extra Page</div>
+        <div class="addon-price">₹2,000 / page</div>
+        <div class="addon-desc">Additional pages beyond your package limit.</div>
+      </div>
+      <div class="addon">
+        <div class="addon-name">Rush Delivery</div>
+        <div class="addon-price">+40% of total</div>
+        <div class="addon-desc">Need it in half the time? 50% faster, 40% higher price.</div>
+      </div>
+      <div class="addon">
+        <div class="addon-name">Extra Revisions</div>
+        <div class="addon-price">₹1,500 / round</div>
+        <div class="addon-desc">Beyond the included rounds. Each round = one set of changes.</div>
+      </div>
+      <div class="addon">
+        <div class="addon-name">Content Upload</div>
+        <div class="addon-price">₹2,500 flat</div>
+        <div class="addon-desc">You send the content, I place it properly in the final design.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROCESS -->
+  <div class="process-wrap">
+    <div class="section-label">How It Works</div>
+    <div class="process-steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-name">Discovery Call</div>
+        <div class="step-desc">30 min call. I understand what you need, you understand what I build. We both decide if it's a fit.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-name">Scope + Quote</div>
+        <div class="step-desc">I send a written scope document with exact deliverables, timeline, and fixed price. No vague estimates.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-name">50% Upfront</div>
+        <div class="step-desc">Half the fee before I start. Protects us both. I build once payment clears — usually same day.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <div class="step-name">Build + Review</div>
+        <div class="step-desc">I build. You review. We iterate within the agreed revision rounds. Clear feedback = faster delivery.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">05</div>
+        <div class="step-name">Launch + 50%</div>
+        <div class="step-desc">Final payment before handover. I deploy to your domain, hand over all files, and we're done.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq-wrap">
+    <div class="section-label">Common Questions</div>
+    <div class="faq-grid">
+      <div class="faq-item">
+        <div class="faq-q">Do you work with clients outside Bengaluru?</div>
+        <div class="faq-a">Yes. 100% remote. I've worked with clients across India and internationally. Time zone is IST, response within 24 hours.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I see your previous work?</div>
+        <div class="faq-a">Yes — my GitHub has live demos of everything I've built publicly. DM me and I'll send specific examples relevant to your project.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What if I need changes after launch?</div>
+        <div class="faq-a">I don't do ongoing maintenance by default. Post-launch changes are billed as add-ons at ₹1,500 per revision round. Easy to arrange.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you do backend / full-stack?</div>
+        <div class="faq-a">No. Frontend only — HTML, CSS, JavaScript, React. For backend needs, I can refer you to trusted developers I've worked with.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Why fixed pricing and not hourly?</div>
+        <div class="faq-a">Hourly pricing creates anxiety for clients. You should know exactly what you're paying before we start, not find out at the end.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What do you need from me to start?</div>
+        <div class="faq-a">Your content (text, logo, images if any), brand references, and a clear brief. The clearer your brief, the better the result.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-row">
+    <div class="cta-text">
+      <div class="cta-headline">Ready to build something?</div>
+      <!-- ↓ UPDATE YOUR CONTACT ↓ -->
+      <div class="cta-sub">DM on Instagram · WhatsApp · or email — whichever is easier for you.</div>
+    </div>
+    <div class="cta-btns">
+      <!-- ↓ UPDATE THESE LINKS ↓ -->
+      <a class="btn-ink" href="https://wa.me/91XXXXXXXXXX?text=Hi%2C+I+saw+your+pricing+page+and+I%27d+like+to+discuss+a+project" target="_blank">
+        💬 WhatsApp Me
+      </a>
+      <a class="btn-outline" href="mailto:you@email.com?subject=Project Enquiry">
+        ✉ Send Email
+      </a>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <!-- ↓ UPDATE YOUR NAME + LINKS ↓ -->
+  <span>© 2025 Your Name · Frontend Developer · Bengaluru</span>
+  <span>Prices in INR · Inclusive of taxes · Updated June 2025</span>
+</footer>
+
+</body>
+</html>
